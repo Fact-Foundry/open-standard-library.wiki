@@ -12,29 +12,4 @@ The following file types are either supported or are planning support.
 | 4 | Tab Delimited (txt) | Not Started | Not Started |
 
 
-## Using the Library
-
-This library uses a Workbook model created in the Spreadsheet service that is implemented through the interface ISpreadsheet. 
-
-```
-await using (var spreadsheet = host.Services.GetService<ISpreadsheet>())
-{
-    var workbook = spreadsheet.Workbook;
-
-    ...
-}
-```
-
-Once the Workbook model has been populated, the library can convert this model to different file types. The following sections show examples of how to use each one. 
-
-Workbooks can also be turned into a 2D array using the following code. 
-
-```
-await using (var spreadsheet = host.Services.GetService<ISpreadsheet>())
-{
-    var workbook = spreadsheet.Workbook;
-
-    // Converts the first sheet to a 2D array
-    var sheet1 = workbook.Sheets.First().ToArray();
-}
-```
+Check the Using the Library section to learn more on how to use this library for generating different file types.
