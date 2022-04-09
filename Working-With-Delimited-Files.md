@@ -1,17 +1,22 @@
 # Supported Delimiters
 
-Comma
-Tab
-Pipe
+| Delimiter | File Type |
+| --- | --- |
+| Comma | CSV |
+| Tab | TXT |
+| Pipe | TXT |
 
-### Create CSV File
+### Create Delimited File
 
-To convert a Workbook to a CSV file, use the following example.
+To convert a Workbook to a delimited file, use the following example.
 
 ```
 await using (var spreadsheet = host.Services.GetService<ISpreadsheet>())
 {
     var workbook = spreadsheet.Workbook;
+
+    // Set to Comma by default. Other options are listed in the table at the top of this page.
+    workbook.ColumnDelimeter = ColumnDelimeter.Comma;
 
     var sheet1 = await workbook.AddSheetAsync();
 
@@ -28,7 +33,9 @@ await using (var spreadsheet = host.Services.GetService<ISpreadsheet>())
 }
 ```
 
-When converting to a CSV file, the values will be wrapped in double-quotes and separated by commas. Additionally, double-quotes inside a column's text will be properly esacped. 
+When converting to a CSV file, the values will be wrapped in double-quotes and separated by commas. Additionally, double-quotes inside a column's text will be properly escaped. 
+
+Other delimited types do not escape double-quotes and do not wrap values in double-quotes.
 
 The code above generates the following output. 
 
@@ -37,7 +44,7 @@ The code above generates the following output.
 "5"" Fitting","10.20"
 ```
 
-### Import CSV File
+### Import Delimited File
 
 To import a CSV file into a workbook, the CSV must be in a valid format. The following text is an example of properly formatted text.
 
