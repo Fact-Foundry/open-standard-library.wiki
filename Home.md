@@ -12,4 +12,4 @@ The following file types are either supported or are planning support.
 | 4 | Tab Delimited (txt) | Not Started | Not Started |
 
 
-Check the Using the Library section to learn more on how to use this library for generating different file types.
+Check the [Using the Library]("https://github.com/kupokev/open-standard-library/wiki/Using-the-library") section to learn more on how to use this library for generating different file types.
