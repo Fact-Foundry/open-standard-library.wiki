@@ -24,8 +24,8 @@ await using (var spreadsheet = host.Services.GetService<ISpreadsheet>())
 }
 ```
 
-Working with [Delimited files](https://github.com/kupokev/open-standard-library/wiki/Working-With-Delimited-Files)
+Working with [Delimited](https://github.com/kupokev/open-standard-library/wiki/Working-With-Delimited-Files) files
 
-Working with [Open Document Standard](https://github.com/kupokev/open-standard-library/wiki/Working-With-Open-Document-Standard)
+Working with [Open Document Standard](https://github.com/kupokev/open-standard-library/wiki/Working-With-Open-Document-Standard) files
 
-Working with Open Office XML
+Working with Open Office XML files
