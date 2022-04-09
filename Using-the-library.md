@@ -1,4 +1,3 @@
-## Using the Library
 
 This library uses a Workbook model created in the Spreadsheet service that is implemented through the interface ISpreadsheet. 
 
